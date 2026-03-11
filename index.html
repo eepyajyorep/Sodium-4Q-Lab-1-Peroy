@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Webpage</title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <form name="order-form" action="checkout.html" onsubmit="return validateForm()">
+
+        <label for="username">Name:</label>
+        <input type="text" name="username" id="username" required>
+        <br><br>
+
+        <label for="ordersOfPasta">How many pasta would you like to buy:</label>
+        <input type="number" name="ordersOfPasta" id="ordersOfPasta" min="0" max="100">
+        <br><br>
+
+        <label for="ordersOfSoap">How many soap would you like to buy:</label>
+        <input type="number" name="ordersOfSoap" id="ordersOfSoap" min="0" max="100">
+        <br><br>
+
+        <label for="payment">How much money you have for payment:</label>
+        <input type="number" name="payment" id="payment" min="0" max="1000" step="0.01">
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
